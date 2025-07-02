@@ -1,0 +1,26 @@
+@charset "UTF-8";
+
+*{
+    margin: 0;
+    padding: 0;
+}
+body{
+    box-sizing: border-box;
+}
+:root{
+    --cor-primaria: #BED8C8;
+    --cor-secudaria: #FA9191;
+    --cor-terciaria: #EFEFEF;
+}
+header{
+    background-color: var(--cor-secudaria);
+    display: flex;
+    height: 5vh;
+    align-items: center;
+    gap: 20px;
+    justify-content: center;
+}
+header a{
+    text-decoration: none;
+    color: var(--cor-primaria);
+}
